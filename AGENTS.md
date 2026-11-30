@@ -127,7 +127,7 @@ All errors extend `ChartMogulException` with HTTP status and response body:
 
 ### CI
 
-GitHub Actions on push/PR to main. Matrix: PHP 8.0, 8.1, 8.4. Three jobs: tests (phpunit), coding guidelines (php-cs-fixer --dry-run), static analysis (phpstan).
+GitHub Actions on push/PR to main. Matrix: PHP 8.0, 8.1, 8.4, 8.5, 8.6. Three jobs: tests (phpunit), coding guidelines (php-cs-fixer --dry-run), static analysis (phpstan).
 
 ## Code style
 
